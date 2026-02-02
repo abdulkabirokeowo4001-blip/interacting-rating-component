@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.mi-container{
+    /* background-color: red; */
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 20px;
+    /* text-decoration: none; */
+    margin-top: 20px;
+}
+.mi-blogs{
+    text-decoration: none;
+    color: #5D64CA;
+}
+p{
+    display: flex;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 700;
+    margin-top: 20px;
+    text-decoration: none;
+}
+a{
+    color: rgba(0, 0, 255, 0.729);
+text-decoration: none;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+   
+    margin-top: 20px;
+    padding-bottom: 20px;
+    border: none;
+    padding-right: 20PX;
+    padding-left: 20PX;
+
+}
+input{
+    padding: 15px;
+border-width:2PX ;
+border-radius: 5px;
+font-size: 18px;
+border-color: rgba(128, 128, 128, 0.546);
+border-style: groove;
+
+}
+button{
+    padding:15px ;
+    margin-top: 10px;
+    background-color: blue;
+    color: white;
+    border-radius:5px;
+    font-size: 15px;
+}
+section{
+    background-color:white;
+  width: 30%;
+  margin-left: auto;
+  margin-right:  auto;
+  margin-top: 100px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 30px;
+  padding-bottom: 80px;
+  border-radius: 20px;
+  border-width: 5px;
+}
+body{
+    background-color: rgba(128, 128, 128, 0.391);
+}

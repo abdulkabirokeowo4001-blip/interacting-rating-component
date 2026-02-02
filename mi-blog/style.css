@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.mi-blogs{
+    font-size: 20px;
+    font-weight: 700;
+     text-decoration:none;
+     color: #5d64ca;
+}
+.mi-container{
+    display: flex;
+gap: 5px;
+margin-top: 10px;
+margin-left: 10px;
+align-items: center;
+padding-left: 55px;
+}
+.pic1{
+    height: 80px; ;
+}
+/* welcome div */
+h1{
+letter-spacing: 1px;
+font-size: 54px;
+text-transform: capitalize;
+font-family: "Bitcount Prop Single Ink";
+}
+
+section{
+    display: flex;
+    justify-content: space-around;
+    /* margin-bottom: 50px; */
+    margin-top:80px;
+   /* background-color: brown; */
+}
+p{
+    font-size: 20px;
+    padding-top: 20px;
+    margin-bottom: 20px;
+    font-family: "Roboto", "sans-serif";
+    font-weight: 400;
+}
+
+.icon{
+    color: yellow;
+    font-size: 40px;
+    
+}
+
+.contents{
+    /* background-color: green; */
+    width: 50%
+}
+.button{
+  background-color: #5d64ca; 
+    height: 40px;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
